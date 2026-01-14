@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Educational</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #334155;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        aside {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        aside h3 {
+            margin-bottom: 10px;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside ul li {
+            margin-bottom: 10px;
+        }
+
+        main {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .hero {
+            background: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .components {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .card h4 {
+            margin-bottom: 8px;
+            color: #1e293b;
+        }
+
+        footer {
+            background: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Computer Components</h1>
+    <p>Learn the basic parts of a computer system</p>
+</header>
+
+<nav>
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Computers.html">Pre Built Pcs</a></li>
+      <li class="nav-item"><a class="nav-link" href="Employees.html">Employees</a></li>
+      <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+      <li class="nav-item active"><a class="nav-link" href="Education.html">Education</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <aside>
+        <h3>Topics</h3>
+        <ul>
+            <li>CPU</li>
+            <li>Motherboard</li>
+            <li>RAM</li>
+            <li>Storage</li>
+            <li>Power Supply</li>
+            <li>Input Devices</li>
+            <li>Output Devices</li>
+        </ul>
+    </aside>
+
+    <main>
+        <div class="hero">
+            <h2>What Are Computer Components?</h2>
+            <p>
+                Computer components are the physical parts that make up a computer system.
+                Each component has a specific role that allows the computer to function properly.
+            </p>
+        </div>
+
+        <section class="components">
+
+            <div class="card">
+                <h4>CPU (Central Processing Unit)</h4>
+                <p>The brain of the computer that performs calculations and executes instructions.</p>
+            </div>
+
+            <div class="card">
+                <h4>Motherboard</h4>
+                <p>The main circuit board that connects all computer components together.</p>
+            </div>
+
+            <div class="card">
+                <h4>RAM (Random Access Memory)</h4>
+                <p>Temporary memory used to store data that the computer is actively using.</p>
+            </div>
+
+            <div class="card">
+                <h4>Storage (HDD / SSD)</h4>
+                <p>Used to permanently store the operating system, software, and files.</p>
+            </div>
+
+            <div class="car
