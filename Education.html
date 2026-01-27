@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Educational</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #334155;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .edu-row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        aside {
+            min-width: 180px;
+            max-width: 220px;
+            background: #e2e8f0;
+            padding: 20px 15px;
+            border-radius: 8px;
+            margin-right: 24px;
+            margin-bottom: 20px;
+            height: fit-content;
+        }
+        aside h3 {
+            margin-bottom: 1rem;
+        }
+        aside ul {
+            list-style: disc inside;
+            padding-left: 0;
+        }
+        aside li {
+            margin-bottom: 0.5rem;
+        }
+        main {
+            flex: 1 1 0%;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            min-width: 0;
+        }
+
+        footer {
+            background: #1e293b;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 15px;
+            }
+            header h1 {
+                font-size: 1.5rem;
+            }
+            nav {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            nav a {
+                font-size: 0.9rem;
+            }
+            img[alt="Logo"] {
+                width: 40px !important;
+                top: 10px !important;
+                left: 10px !important;
+            }
+            .container {
+                padding: 10px;
+            }
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.2rem;
+            }
+            nav {
+                padding: 5px;
+            }
+            .edu-row {
+                flex-direction: column;
+            }
+            aside {
+                margin-right: 0;
+                margin-bottom: 16px;
+                width: 100%;
+            }
+            main {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="Images/pc logo3.jpg" alt="Logo" style="width: 80px; position: absolute; top: 20px; left: 20px;">
+    <h1>Computer Components</h1>
+    <p>Learn the basic parts of a computer system</p>
+</header>
+
+<nav>
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Computers.html">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="Employees.html">Employees</a></li>
+      <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+      <li class="nav-item active"><a class="nav-link" href="Education.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="Form.html">Form</a></li>
+</nav>
+
+<div class="container">
+    <div class="edu-row">
+        <aside>
+            <h3>Topics</h3>
+            <ul>
+                <li>CPU</li>
+                <li>Motherboard</li>
+                <li>RAM</li>
+                <li>Storage</li>
+            </ul>
+        </aside>
+        <main>
+            <div class="hero">
+                <h2>What Are Computer Components?</h2>
+                <p>
+                    Computer components are the physical parts that make up a computer system.
+                    Each component has a specific role that allows the computer to function properly.
+                </p>
+            </div>
+            <section class="components">
+                <div class="card">
+                    <h4>CPU (Central Processing Unit)</h4>
+                    <p>The brain of the computer that performs calculations and executes instructions.</p>
+                </div>
+                <div class="card">
+                    <h4>Motherboard</h4>
+                    <p>The main circuit board that connects all computer components together.</p>
+                </div>
+                <div class="card">
+                    <h4>RAM (Random Access Memory)</h4>
+                    <p>Temporary memory used to store data that the computer is actively using.</p>
+                </div>
+                <div class="card">
+                    <h4>Storage (HDD / SSD)</h4>
+                    <p>Used to permanently store the operating system, software, and files.</p>
+                </div>
+            </section>
+            <br>
+            <div class="container">
+                <div id="accordion">
+                    <div class="card">
+                    <div class="card-header">
+                        <a class="card-link" data-toggle="collapse" href="#collapseOne">
+                        About Us
+                        </a>
+                    </div>
+                    <div id="collapseOne" class="collapse show" data-parent="#accordion">
+                        <div class="card-body">
+                            <ul style="margin-top:8px; list-style:disc; padding-left:20px;">
+                                <li>We Were made in 2022</li>
+                                <li>We are located in strabane</li>
+                                <li>We buy, sell, make and repair any electronic device</li>
+                            </ul>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="card">
+                    <div class="card-header">
+                        <a class="collapsed card-link" data-toggle="collapse" href="#collapseTwo">
+                        Experience
+                    </a>
+                    </div>
+                    <div id="collapseTwo" class="collapse" data-parent="#accordion">
+                        <div class="card-body">
+                            <ul style="margin-top:8px; list-style:disc; padding-left:20px;">
+                                <li>All our employees have atleast 3 years work experience</li>
+                                <li>All our employees also have a degree in their respected fields</li>
+                                <li>I have 20 years+ of experience in the IT industry</li>
+                            </ul>
+                       </div>
+                    </div>
+                    <div class="card">
+                    <div class="card-header">
+                        <a class="collapsed card-link" data-toggle="collapse" href="#collapseThree">
+                        Looking for Employees
+                        </a>
+                    </div>
+                    <div id="collapseThree" class="collapse" data-parent="#accordion">
+                        <div class="card-body">
+                            <ul style="margin-top:8px; list-style:disc; padding-left:20px;">
+                                <li>We are always looking for talented individuals to join our team</li>
+                                <li>Positions available in repair, sales, and customer service</li>
+                                <li>Contact us for more information on via our form</li>
+                            </ul>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<footer class="text-center bg-dark text-white py-3">
+    <h3>Footer</h3>
+    <div style="margin: 10px 0; float: right; margin-right: 10%;">
+        <a href="https://www.instagram.com" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;"><img src="Images/INSTAGRAM ICON.jpg" alt="Instagram" style="width: 30px; height: 30px;"></a>
+        <a href="https://www.youtube.com" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;"><img src="Images/YOUTUBE ICON.jpg" alt="YouTube" style="width: 30px; height: 30px;"></a>
+        <a href="https://www.x.com" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;"><img src="Images/X ICON.png" alt="X" style="width: 30px; height: 30px;"></a>
+    </div>
+    <div class="container">
+    <div class="row">
+        <div class="col=md-6">
+        <p>Copyrigth &copy 2025 &middot All right reserved &middot Jxpc services</p>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="https://policies.google.com/privacy?hl=en-GB" class="text-muted">Privacy Policy</a></li>
+                <li class="list-inline-item"><a href="https://uk.practicallaw.thomsonreuters.com/5-201-7195?transitionType=Default&contextData=(sc.Default)&firstPage=true" class="text-muted">Terms of Use</a></li>
+                <li class="list-inline-item"><a href="Form.html" class="text-muted">Contact Us</a></li>
+            </ul>
+         </div>
+       </div>
+    </div>
+</footer>
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+
+      <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
